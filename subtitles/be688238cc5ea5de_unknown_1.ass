@@ -1,0 +1,291 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:14.69,0:00:15.94,Default,,0,0,0,,{\an8}Skadoosh.
+Dialogue: 0,0:00:29.03,0:00:32.12,Default,,0,0,0,,Aduhai. Saya akan beli bot sendiri.
+Dialogue: 0,0:00:39.54,0:00:42.54,Default,,0,0,0,,Yang ini, aprikot…
+Dialogue: 0,0:00:43.63,0:00:46.93,Default,,0,0,0,,Dan di sini, kismis.
+Dialogue: 0,0:00:47.43,0:00:50.18,Default,,0,0,0,,Baiklah. Mari kita punggah segera.
+Dialogue: 0,0:00:53.64,0:00:55.18,Default,,0,0,0,,Berat betul kismis ini.
+Dialogue: 0,0:00:58.77,0:01:00.56,Default,,0,0,0,,Aduhai. Kamu dengar sesuatu?
+Dialogue: 0,0:01:06.03,0:01:08.37,Default,,0,0,0,,Itu Veruca Dumont!
+Dialogue: 0,0:01:22.46,0:01:26.76,Default,,0,0,0,,Ini berita besar. Ikat dia.\NMari kita bawa dia kepada kesateria.
+Dialogue: 0,0:01:29.09,0:01:31.59,Default,,0,0,0,,Mungkin kepala dia ada harga.
+Dialogue: 0,0:02:04.84,0:02:09.05,Default,,0,0,0,,{\an8}Cuba awak lihat.\NIa boleh musnah pada bila-bila masa.
+Dialogue: 0,0:02:10.84,0:02:12.59,Default,,0,0,0,,{\an8}Saya rindu Perisai Luthera.
+Dialogue: 0,0:02:12.68,0:02:14.97,Default,,0,0,0,,{\an8}Nama yang pelik untuk pedang.
+Dialogue: 0,0:02:15.56,0:02:16.39,Default,,0,0,0,,{\an8}Whoa!
+Dialogue: 0,0:02:18.10,0:02:22.40,Default,,0,0,0,,{\an8}Hei, ia bukan tentang pedang.\NIa tentang pahlawan yang memegangnya!
+Dialogue: 0,0:02:26.40,0:02:29.07,Default,,0,0,0,,{\an8}Ini sebenarnya tentang pedang.
+Dialogue: 0,0:02:29.86,0:02:32.11,Default,,0,0,0,,{\an8}Saya tak pernah ke utara.
+Dialogue: 0,0:02:32.20,0:02:34.83,Default,,0,0,0,,{\an8}Alfie sentiasa cakap dia akan bawa saya.
+Dialogue: 0,0:02:36.33,0:02:38.62,Default,,0,0,0,,{\an8}Dia suka alam semula jadi.
+Dialogue: 0,0:02:38.71,0:02:40.13,Default,,0,0,0,,{\an8}Oh, ya!
+Dialogue: 0,0:02:40.21,0:02:43.76,Default,,0,0,0,,{\an8}Dia pandai kenal pasti flora tempatan.
+Dialogue: 0,0:02:48.72,0:02:51.51,Default,,0,0,0,,{\an8}Tiada orang menarik tinggal sejauh ini.
+Dialogue: 0,0:02:51.59,0:02:54.55,Default,,0,0,0,,{\an8}Mungkin orang yang hantar Alfie tahu.
+Dialogue: 0,0:02:54.64,0:02:56.73,Default,,0,0,0,,{\an8}Mungkin mereka tahu caranya.
+Dialogue: 0,0:02:56.81,0:02:58.02,Default,,0,0,0,,{\an8}Apa rancangan kita?
+Dialogue: 0,0:02:58.10,0:03:01.06,Default,,0,0,0,,{\an8}Lubang asid? Letupan tenaga mistik?
+Dialogue: 0,0:03:01.14,0:03:04.02,Default,,0,0,0,,{\an8}Oh! Atau naga yang hembus api elektrik?
+Dialogue: 0,0:03:04.11,0:03:07.61,Default,,0,0,0,,{\an8}Atau playar gergasi?
+Dialogue: 0,0:03:07.69,0:03:09.11,Default,,0,0,0,,{\an8}Awak faham?
+Dialogue: 0,0:03:10.15,0:03:11.61,Default,,0,0,0,,{\an8}Ya, bukan playar.
+Dialogue: 0,0:03:13.66,0:03:14.91,Default,,0,0,0,,{\an8}Blade, awak okey?
+Dialogue: 0,0:03:14.99,0:03:16.83,Default,,0,0,0,,{\an8}Saya minta maaf. Cuma…
+Dialogue: 0,0:03:16.91,0:03:21.08,Default,,0,0,0,,{\an8}Saya dah bayangkan sejak dari kecil.
+Dialogue: 0,0:03:21.62,0:03:25.37,Default,,0,0,0,,{\an8}Sebenarnya awak tak terlepas banyak.
+Dialogue: 0,0:03:25.46,0:03:26.38,Default,,0,0,0,,Kenapa?
+Dialogue: 0,0:03:26.46,0:03:31.59,Default,,0,0,0,,Maksud saya, Alfie tak begitu berminat\Ndengan dunia kesateria. Seperti, dia agak…
+Dialogue: 0,0:03:32.18,0:03:33.56,Default,,0,0,0,,Kebosanan.
+Dialogue: 0,0:03:33.64,0:03:36.81,Default,,0,0,0,,Terima kasih atas kisah\Nsejarah abang saya,
+Dialogue: 0,0:03:36.89,0:03:42.10,Default,,0,0,0,,rasanya saya akan tahu jika Alfie rasa\N"bosan" dengan kerja yang dia impikan!
+Dialogue: 0,0:03:42.60,0:03:43.43,Default,,0,0,0,,Apa?
+Dialogue: 0,0:03:47.69,0:03:50.40,Default,,0,0,0,,Kami dah rapat, sekarang dia benci saya.
+Dialogue: 0,0:03:50.49,0:03:52.20,Default,,0,0,0,,- Tak.\N- Akna.
+Dialogue: 0,0:03:52.28,0:03:54.12,Default,,0,0,0,,Boleh tak jangan ketinggalan?
+Dialogue: 0,0:03:57.87,0:04:02.50,Default,,0,0,0,,Awak tahu? Awak perlukan masa\Nyang sangat lama untuk ambil hati Blade!
+Dialogue: 0,0:04:02.58,0:04:04.42,Default,,0,0,0,,Awak fikir dia suka awak,
+Dialogue: 0,0:04:04.50,0:04:07.54,Default,,0,0,0,,tapi itu perangkap dan awak dalam gua,
+Dialogue: 0,0:04:07.63,0:04:11.26,Default,,0,0,0,,tersembunyi dari alam,\Ndan walaupun gua itu bagus,
+Dialogue: 0,0:04:11.34,0:04:13.34,Default,,0,0,0,,ia adalah gua sisi buruk.
+Dialogue: 0,0:04:15.18,0:04:17.85,Default,,0,0,0,,Rupanya ia adalah gua sisi buruk.
+Dialogue: 0,0:04:18.47,0:04:19.30,Default,,0,0,0,,Tapi,
+Dialogue: 0,0:04:19.39,0:04:20.22,Default,,0,0,0,,jangan risau.
+Dialogue: 0,0:04:20.31,0:04:25.27,Default,,0,0,0,,Saya akan ajar gaya Po dan awak berdua\Nakan jadi kawan rapat. Ikut arahan saya.
+Dialogue: 0,0:04:26.31,0:04:28.77,Default,,0,0,0,,Ini akan jadi satu bencana.
+Dialogue: 0,0:04:47.88,0:04:49.42,Default,,0,0,0,,Mana semua orang?
+Dialogue: 0,0:04:50.00,0:04:52.84,Default,,0,0,0,,Pergi masuk. Blade suka ketegasan.
+Dialogue: 0,0:04:57.01,0:04:59.72,Default,,0,0,0,,Mari kita tanya di pekan sebelah.
+Dialogue: 0,0:05:00.31,0:05:02.40,Default,,0,0,0,,Pekan sebelah sangat jauh.
+Dialogue: 0,0:05:02.47,0:05:06.77,Default,,0,0,0,,- Jangan risau, kita akan cari sesuatu.\N- Ya! Jangan putus asa!
+Dialogue: 0,0:05:06.85,0:05:09.64,Default,,0,0,0,,- Awak rasa saya putus asa?\N- Tak!
+Dialogue: 0,0:05:09.73,0:05:11.15,Default,,0,0,0,,Hei. Cuba lihat!
+Dialogue: 0,0:05:12.11,0:05:16.45,Default,,0,0,0,,Count Thistleton,\NRatu kata awak terkorban di medan perang.
+Dialogue: 0,0:05:16.53,0:05:17.61,Default,,0,0,0,,Oh tak,
+Dialogue: 0,0:05:17.70,0:05:20.49,Default,,0,0,0,,itu saudara kembar tiga saya Reginald,
+Dialogue: 0,0:05:20.58,0:05:26.67,Default,,0,0,0,,sekarang saudara kembar saya Ramsey\Ntelah merampas wilayah Roseport.
+Dialogue: 0,0:05:26.75,0:05:29.79,Default,,0,0,0,,Nampaknya perang ini belum berakhir.
+Dialogue: 0,0:05:29.88,0:05:31.21,Default,,0,0,0,,Tapi, sebelum itu…
+Dialogue: 0,0:05:34.09,0:05:34.92,Default,,0,0,0,,Apa…
+Dialogue: 0,0:05:39.09,0:05:42.43,Default,,0,0,0,,Jadi, akhirnya Ratu\Nmengiktiraf kewujudan kita.
+Dialogue: 0,0:05:43.01,0:05:44.64,Default,,0,0,0,,Kamu bercakap dengan saya?
+Dialogue: 0,0:05:45.60,0:05:47.94,Default,,0,0,0,,Awak seorang kesateria, betul?
+Dialogue: 0,0:05:48.90,0:05:52.82,Default,,0,0,0,,Nama saya Edgar. Ikut saya.\NSaya boleh tunjukkan awak paya.
+Dialogue: 0,0:05:53.65,0:05:55.90,Default,,0,0,0,,Lihat! Orang di sini menarik.
+Dialogue: 0,0:05:55.99,0:05:59.16,Default,,0,0,0,,Bercakap dengan objek tak bernyawa,\Nsaya faham.
+Dialogue: 0,0:06:01.32,0:06:05.70,Default,,0,0,0,,Tolong jangan cakap\Nawak tak cekap seperti yang terakhir, ya?
+Dialogue: 0,0:06:05.79,0:06:09.09,Default,,0,0,0,,Apa nama dia? Oh, nama dia… Alan.
+Dialogue: 0,0:06:09.17,0:06:12.38,Default,,0,0,0,,Apa? Bukan. Arnold. Bukan. Apa…
+Dialogue: 0,0:06:12.46,0:06:13.38,Default,,0,0,0,,Alfie?
+Dialogue: 0,0:06:13.46,0:06:14.54,Default,,0,0,0,,Ya, dia.
+Dialogue: 0,0:06:15.46,0:06:16.84,Default,,0,0,0,,Tak guna betul!
+Dialogue: 0,0:06:18.55,0:06:20.76,Default,,0,0,0,,Sebentar, apa maksud awak tak guna?
+Dialogue: 0,0:06:23.89,0:06:24.72,Default,,0,0,0,,Syaitan!
+Dialogue: 0,0:06:29.98,0:06:32.36,Default,,0,0,0,,Hei! Apa masalah kamu?
+Dialogue: 0,0:06:36.98,0:06:39.02,Default,,0,0,0,,Jadi, awak nampak mesra.
+Dialogue: 0,0:06:39.11,0:06:41.74,Default,,0,0,0,,Dulu ramai ada orang di Festermouth
+Dialogue: 0,0:06:41.82,0:06:45.49,Default,,0,0,0,,dengan impian besar untuk\Nberkembang menjadi pekan sebenar.
+Dialogue: 0,0:06:45.58,0:06:48.79,Default,,0,0,0,,Kini hanya saya dan anak patung saya.
+Dialogue: 0,0:06:49.62,0:06:52.71,Default,,0,0,0,,Baiklah.\NBoleh ceritakan tentang kesateria itu?
+Dialogue: 0,0:06:52.79,0:06:57.13,Default,,0,0,0,,Ya, raksasa. Itu sebabnya\Nawak berada di sini, bukan?
+Dialogue: 0,0:06:57.21,0:06:59.38,Default,,0,0,0,,Kami dah lama merayu pada Ratu,
+Dialogue: 0,0:06:59.47,0:07:04.35,Default,,0,0,0,,tapi kesateria yang Baginda hantar\Nke dalam paya, beredar begitu sahaja.
+Dialogue: 0,0:07:04.85,0:07:09.40,Default,,0,0,0,,Dah 15 tahun saya tunggu\Nseseorang selesaikannya.
+Dialogue: 0,0:07:09.48,0:07:11.27,Default,,0,0,0,,Kenapa awak masih di sini?
+Dialogue: 0,0:07:11.35,0:07:14.02,Default,,0,0,0,,Saya tak boleh tinggal anak patung saya!
+Dialogue: 0,0:07:14.61,0:07:18.07,Default,,0,0,0,,Ya. Tak mahu buat mereka marah, bukan?
+Dialogue: 0,0:07:18.15,0:07:20.86,Default,,0,0,0,,Alfie pergi tanpa penjelasan?
+Dialogue: 0,0:07:21.45,0:07:25.45,Default,,0,0,0,,Dia ada jerit, "Saya perlu pergi!"\Nsebelum dia beredar.
+Dialogue: 0,0:07:25.53,0:07:27.91,Default,,0,0,0,,Itu bukan seperti Alfie.
+Dialogue: 0,0:07:28.49,0:07:29.99,Default,,0,0,0,,Setuju dengan dia.
+Dialogue: 0,0:07:31.83,0:07:36.17,Default,,0,0,0,,Ya. Awak betul, Blade.\NItu bukan seperti dia. Pelik.
+Dialogue: 0,0:07:36.25,0:07:38.34,Default,,0,0,0,,Tadi awak tak cakap begitu.
+Dialogue: 0,0:07:38.92,0:07:40.05,Default,,0,0,0,,Saya, sebenarnya…
+Dialogue: 0,0:07:40.13,0:07:41.21,Default,,0,0,0,,Yang mana satu?
+Dialogue: 0,0:07:41.30,0:07:43.51,Default,,0,0,0,,Kedua-duanya? Eh, bukan? Ya.
+Dialogue: 0,0:07:43.59,0:07:47.22,Default,,0,0,0,,Abang saya pasti akan\Nselesaikan misi seperti itu.
+Dialogue: 0,0:07:50.14,0:07:52.02,Default,,0,0,0,,Pasti ada penjelasan.
+Dialogue: 0,0:07:59.65,0:08:02.53,Default,,0,0,0,,Kami akan uruskan raksasa rawa untuk awak.
+Dialogue: 0,0:08:02.61,0:08:04.45,Default,,0,0,0,,- Betul ke?\N- Awak serius?
+Dialogue: 0,0:08:05.57,0:08:09.78,Default,,0,0,0,,Apa yang ada di dalam sana\Nada jawapan tentang Alfie. Saya yakin.
+Dialogue: 0,0:08:14.29,0:08:16.42,Default,,0,0,0,,Tunggu, ada ganjaran ke?
+Dialogue: 0,0:08:16.50,0:08:17.50,Default,,0,0,0,,Ya.
+Dialogue: 0,0:08:17.59,0:08:20.47,Default,,0,0,0,,Satu anak patung pilihan awak.
+Dialogue: 0,0:08:23.63,0:08:25.05,Default,,0,0,0,,- Setuju.\N- Aduhai…
+Dialogue: 0,0:08:57.71,0:08:59.09,Default,,0,0,0,,Awak nampak apa?
+Dialogue: 0,0:08:59.17,0:09:01.80,Default,,0,0,0,,Saya tak tahu. Rasanya tiada apa-apa!
+Dialogue: 0,0:09:08.30,0:09:11.39,Default,,0,0,0,,Timbunan tanah ini\Nnampak seperti datuk bandar.
+Dialogue: 0,0:09:12.64,0:09:14.73,Default,,0,0,0,,Adakah dia dipilih semula?
+Dialogue: 0,0:09:19.90,0:09:21.57,Default,,0,0,0,,Hari dah semakin gelap.
+Dialogue: 0,0:09:22.40,0:09:27.11,Default,,0,0,0,,Mungkin kita patut berehat\Ndan sambung pagi esok?
+Dialogue: 0,0:09:29.70,0:09:32.33,Default,,0,0,0,,- Ya, Blade mungkin…\N- Kita perlu bergerak.
+Dialogue: 0,0:09:32.41,0:09:34.66,Default,,0,0,0,,Ia di sini, saya boleh rasa.
+Dialogue: 0,0:09:34.75,0:09:36.21,Default,,0,0,0,,Itu yang awak rasa?
+Dialogue: 0,0:09:37.21,0:09:39.88,Default,,0,0,0,,Rasanya tempat ini mahu makan kita.
+Dialogue: 0,0:09:44.55,0:09:45.38,Default,,0,0,0,,Syaitan!
+Dialogue: 0,0:09:45.46,0:09:48.26,Default,,0,0,0,,Hei! Boleh awak bertenang?\NIni cuma rumput…
+Dialogue: 0,0:09:55.60,0:09:56.93,Default,,0,0,0,,Raksasa rawa!
+Dialogue: 0,0:10:05.23,0:10:06.98,Default,,0,0,0,,Tendangan saya tak berkesan!
+Dialogue: 0,0:10:18.12,0:10:21.21,Default,,0,0,0,,Rukhmini! Raksasa itu tangkap Rukhmini!
+Dialogue: 0,0:10:23.54,0:10:25.67,Default,,0,0,0,,Mari kita lihat jika ini berkesan!
+Dialogue: 0,0:10:28.05,0:10:31.18,Default,,0,0,0,,Saya dah cakap ia pahlawan\Nyang memegang pedang!
+Dialogue: 0,0:10:32.68,0:10:36.14,Default,,0,0,0,,Tiada apa-apa di dalam. Ia cuma…\NIa cuma lumut.
+Dialogue: 0,0:10:38.43,0:10:39.43,Default,,0,0,0,,Po!
+Dialogue: 0,0:10:44.98,0:10:47.23,Default,,0,0,0,,Akna, saya mahu awak fokus.
+Dialogue: 0,0:10:47.32,0:10:49.32,Default,,0,0,0,,Fokus? Fokus pada apa?
+Dialogue: 0,0:10:49.40,0:10:53.45,Default,,0,0,0,,Yang mati? Tak mati?\NSaya terlalu fokus kepada kematian!
+Dialogue: 0,0:10:53.53,0:10:55.87,Default,,0,0,0,,Saya patut buat apa?
+Dialogue: 0,0:10:55.95,0:10:58.62,Default,,0,0,0,,Akna! Fokus pada berlawan!
+Dialogue: 0,0:10:58.70,0:11:01.62,Default,,0,0,0,,Awak tahu tak?\NSaya dah muak dengan sikap awak!
+Dialogue: 0,0:11:03.46,0:11:08.47,Default,,0,0,0,,Maaf jika naluri pertama saya\Nialah bukan berlawan
+Dialogue: 0,0:11:08.55,0:11:10.26,Default,,0,0,0,,bila nampak raksasa rawa,
+Dialogue: 0,0:11:10.34,0:11:15.55,Default,,0,0,0,,atau jika saya sentiasa salah cakap\Nkerana angin awak kurang baik.
+Dialogue: 0,0:11:15.64,0:11:20.94,Default,,0,0,0,,Apa pun masalah awak, hentikan,\Nkerana saya dah tak tahan!
+Dialogue: 0,0:11:22.02,0:11:25.07,Default,,0,0,0,,Siapa kata awak boleh pergi?\NKembali ke sini!
+Dialogue: 0,0:11:25.56,0:11:28.02,Default,,0,0,0,,Rasanya saya suka awak bila awak marah.
+Dialogue: 0,0:11:37.79,0:11:40.50,Default,,0,0,0,,Siapa berani kacau saya?
+Dialogue: 0,0:11:40.58,0:11:43.54,Default,,0,0,0,,Baiklah, saya tiada masa untuk semua ini!
+Dialogue: 0,0:11:43.62,0:11:47.79,Default,,0,0,0,,Pulangkan semula kawan kami\Nmakhluk raksasa rawa!
+Dialogue: 0,0:11:47.88,0:11:52.14,Default,,0,0,0,,Ya. Raksasa.\NSaya tak pernah dengar sebelum ini.
+Dialogue: 0,0:11:52.72,0:11:54.47,Default,,0,0,0,,Kami mahukan jawapan,
+Dialogue: 0,0:11:54.55,0:11:57.72,Default,,0,0,0,,tapi jika awak terus menyerang,\Nkami akan melawan.
+Dialogue: 0,0:11:57.81,0:11:59.98,Default,,0,0,0,,Itu yang mereka semua katakan.
+Dialogue: 0,0:12:13.61,0:12:17.03,Default,,0,0,0,,Saya dah tunaikan janji saya.\NPergi dari sini.
+Dialogue: 0,0:12:25.21,0:12:28.05,Default,,0,0,0,,Kata-kata awak kepada siapa?\NBeritahu saya!
+Dialogue: 0,0:12:29.55,0:12:30.80,Default,,0,0,0,,Awak serius?
+Dialogue: 0,0:12:35.51,0:12:36.76,Default,,0,0,0,,Kesateria itu.
+Dialogue: 0,0:12:38.10,0:12:40.39,Default,,0,0,0,,Dia janjikan saya ketenangan.
+Dialogue: 0,0:12:43.64,0:12:46.23,Default,,0,0,0,,Tapi sekarang kamu mungkir janji itu.
+Dialogue: 0,0:12:47.23,0:12:50.19,Default,,0,0,0,,Awak yang arah dia cari Senjata Tianshang?
+Dialogue: 0,0:12:51.40,0:12:54.49,Default,,0,0,0,,Kamu tahu Senjata Tianshang?
+Dialogue: 0,0:12:56.36,0:12:59.32,Default,,0,0,0,,Ya, saya nampak persamaannya.
+Dialogue: 0,0:13:24.64,0:13:28.31,Default,,0,0,0,,Serang orang kampung,\Nmengganas di pekan ini.
+Dialogue: 0,0:13:28.40,0:13:30.57,Default,,0,0,0,,Atas perintah Ratu,
+Dialogue: 0,0:13:30.65,0:13:33.15,Default,,0,0,0,,Saya akan tangkap awak untuk dihukum.
+Dialogue: 0,0:13:34.36,0:13:39.20,Default,,0,0,0,,Saya mengganas? Mereka datang\Nke rumah saya, musnahkan rawa saya.
+Dialogue: 0,0:13:39.28,0:13:42.20,Default,,0,0,0,,Kamu tahu tak\Nbetapa sukarnya untuk jaga lumut?
+Dialogue: 0,0:13:44.37,0:13:45.33,Default,,0,0,0,,Tak susah?
+Dialogue: 0,0:13:45.41,0:13:48.71,Default,,0,0,0,,Saya dah tinggal di rawa ini\Nlebih seratus tahun,
+Dialogue: 0,0:13:48.79,0:13:51.25,Default,,0,0,0,,Keluarga saya dah ribuan tahun di sini.
+Dialogue: 0,0:13:51.34,0:13:56.14,Default,,0,0,0,,Sejak kampung itu muncul,\Nsaya tak pernah tenang.
+Dialogue: 0,0:13:56.22,0:14:02.81,Default,,0,0,0,,Mereka panggil rumah saya hodoh, panggil\Nsaya raksasa, jadi, saya pertahankan diri.
+Dialogue: 0,0:14:04.89,0:14:07.69,Default,,0,0,0,,Ada dua sisi untuk setiap cerita.
+Dialogue: 0,0:14:07.77,0:14:10.40,Default,,0,0,0,,Kadangkala, saya adalah raksasa.
+Dialogue: 0,0:14:10.48,0:14:13.69,Default,,0,0,0,,Dalam cerita yang lain, kamu raksasanya.
+Dialogue: 0,0:14:20.91,0:14:22.50,Default,,0,0,0,,Saya faham keluhan awak.
+Dialogue: 0,0:14:22.99,0:14:26.12,Default,,0,0,0,,Saya jadi kesateria untuk bantu orang.
+Dialogue: 0,0:14:26.83,0:14:29.29,Default,,0,0,0,,Untuk buat dunia jadi lebih aman.
+Dialogue: 0,0:14:32.17,0:14:35.42,Default,,0,0,0,,Kamu berbeza dengan yang lain.
+Dialogue: 0,0:14:35.50,0:14:37.67,Default,,0,0,0,,Sanggup buat lebih.
+Dialogue: 0,0:14:37.76,0:14:42.72,Default,,0,0,0,,Sanggup berkorban untuk tegakkan…
+Dialogue: 0,0:14:43.97,0:14:46.97,Default,,0,0,0,,Untuk tegakkan kebenaran.
+Dialogue: 0,0:14:49.48,0:14:54.69,Default,,0,0,0,,Beritahu saya, kesateria. Kamu\Npernah dengar tentang Senjata Tianshang?
+Dialogue: 0,0:14:56.44,0:15:01.19,Default,,0,0,0,,Apa. Jadi raksasa lumut gergasi\Nyang beri abang saya misi ini?
+Dialogue: 0,0:15:01.28,0:15:05.45,Default,,0,0,0,,Hebat. Kita kembali kepada raksasa.\NSaya ada nama, awak tahu!
+Dialogue: 0,0:15:05.53,0:15:07.66,Default,,0,0,0,,Ada sesiapa tanya? Tak.
+Dialogue: 0,0:15:07.75,0:15:09.88,Default,,0,0,0,,Lebih mudah panggil saya raksasa
+Dialogue: 0,0:15:09.96,0:15:14.92,Default,,0,0,0,,kerana saya tua dan lembap\Ndan boleh guna sihir lumut.
+Dialogue: 0,0:15:15.46,0:15:17.21,Default,,0,0,0,,Nama saya Duncan, ya.
+Dialogue: 0,0:15:17.30,0:15:20.05,Default,,0,0,0,,Tapi kenapa awak hantar Alfie\Ndalam misi ini?
+Dialogue: 0,0:15:20.88,0:15:22.63,Default,,0,0,0,,Tak ramai tahu.
+Dialogue: 0,0:15:22.72,0:15:26.47,Default,,0,0,0,,tapi hanya tunggu masa\Nsebelum jatuh ke tangan yang salah,
+Dialogue: 0,0:15:26.56,0:15:28.44,Default,,0,0,0,,kita akan ada masalah.
+Dialogue: 0,0:15:28.52,0:15:33.36,Default,,0,0,0,,Kecuali jika ada kesateria berani\Nboleh musnahkannya dulu.
+Dialogue: 0,0:15:34.06,0:15:37.02,Default,,0,0,0,,Sejujurnya, saya fikir dia akan mati.
+Dialogue: 0,0:15:37.11,0:15:39.70,Default,,0,0,0,,Tapi dia kembali dengan Roda Petir.
+Dialogue: 0,0:15:39.78,0:15:42.45,Default,,0,0,0,,Dia janji saya takkan diganggu!
+Dialogue: 0,0:15:42.53,0:15:46.70,Default,,0,0,0,,Tapi sekarang kamu potong lumut saya\Ndan tanya soalan ini!
+Dialogue: 0,0:15:46.78,0:15:48.82,Default,,0,0,0,,Awak musnahkan? Bagaimana?
+Dialogue: 0,0:15:48.91,0:15:51.08,Default,,0,0,0,,Sudah! Saya dah selesai!
+Dialogue: 0,0:15:58.13,0:16:00.34,Default,,0,0,0,,Kami perlukan jawapan, Duncan!
+Dialogue: 0,0:16:00.42,0:16:02.92,Default,,0,0,0,,Jadi sekarang awak panggil nama saya?
+Dialogue: 0,0:16:06.80,0:16:07.76,Default,,0,0,0,,Ha!
+Dialogue: 0,0:16:16.73,0:16:17.73,Default,,0,0,0,,Wah!
+Dialogue: 0,0:16:21.07,0:16:23.20,Default,,0,0,0,,Tidak, nanti. Duncan, tunggu…
+Dialogue: 0,0:16:24.82,0:16:26.70,Default,,0,0,0,,Kami dah jumpa senjata lain.
+Dialogue: 0,0:16:27.28,0:16:31.24,Default,,0,0,0,,Cubaan yang baik. Kesateria itu juga\Nhampir gagal dapatkan satu.
+Dialogue: 0,0:16:31.33,0:16:34.92,Default,,0,0,0,,Tapi betul. Saya bantu Alfie\Ndapat roda pertama di Tikal,
+Dialogue: 0,0:16:35.00,0:16:36.71,Default,,0,0,0,,kami baru dapat roda kedua.
+Dialogue: 0,0:16:37.63,0:16:41.13,Default,,0,0,0,,Cemeti tersembunyi\Ndalam raksasa batu gergasi.
+Dialogue: 0,0:16:41.21,0:16:44.46,Default,,0,0,0,,Dan sarung tangan itu di China,\Ndan topi keledar itu…
+Dialogue: 0,0:16:44.97,0:16:48.85,Default,,0,0,0,,Saya tak tahu, ia datang sendiri.\NTapi kami dah jumpa!
+Dialogue: 0,0:16:57.60,0:16:59.10,Default,,0,0,0,,Jadi di mana senjatanya?
+Dialogue: 0,0:17:00.52,0:17:03.98,Default,,0,0,0,,Disembunyi dari kesateria.\NKami tak percaya mereka.
+Dialogue: 0,0:17:16.79,0:17:19.63,Default,,0,0,0,,Tolonglah, Bagaimana untuk musnahkannya?
+Dialogue: 0,0:17:20.21,0:17:24.01,Default,,0,0,0,,Jika saya beritahu kamu,\Nkamu berjanji takkan kembali?
+Dialogue: 0,0:17:24.09,0:17:25.26,Default,,0,0,0,,Kami berjanji.
+Dialogue: 0,0:17:31.06,0:17:32.14,Default,,0,0,0,,Baiklah!
+Dialogue: 0,0:17:32.22,0:17:36.68,Default,,0,0,0,,Cara untuk musnahkan\Nialah bawa ke tempat ia ditempa,
+Dialogue: 0,0:17:36.77,0:17:39.56,Default,,0,0,0,,bandar purba Tianshang.
+Dialogue: 0,0:17:40.15,0:17:41.90,Default,,0,0,0,,Whoa!
+Dialogue: 0,0:17:41.98,0:17:43.65,Default,,0,0,0,,Tolong kata ia dekat?
+Dialogue: 0,0:17:43.73,0:17:45.69,Default,,0,0,0,,Dekat, tapi jauh.
+Dialogue: 0,0:17:45.78,0:17:46.61,Default,,0,0,0,,Tenggelam.
+Dialogue: 0,0:17:46.70,0:17:50.33,Default,,0,0,0,,Runtuhan tenggelam semasa\NMahaguru Purba bahagikan dunia.
+Dialogue: 0,0:17:50.41,0:17:56.25,Default,,0,0,0,,Tetapi legenda kata ia masih wujud,\Njauh di bawah kota ah…
+Dialogue: 0,0:17:56.33,0:17:57.46,Default,,0,0,0,,Kota Ah?
+Dialogue: 0,0:17:59.54,0:18:01.75,Default,,0,0,0,,Bukan. Kota London.
+Dialogue: 0,0:18:01.84,0:18:05.97,Default,,0,0,0,,Nanti dulu. Bagaimana awak tahu\Njika awak tak pernah keluar?
+Dialogue: 0,0:18:06.05,0:18:11.60,Default,,0,0,0,,Kerana roh nenek moyang saya\Nterperangkap dalam senjata itu.
+Dialogue: 0,0:18:13.14,0:18:15.81,Default,,0,0,0,,Awak keturunan Mahaguru Purba yang jahat?
+Dialogue: 0,0:18:15.89,0:18:17.85,Default,,0,0,0,,Jahat, ya?
+Dialogue: 0,0:18:17.94,0:18:21.15,Default,,0,0,0,,Dua sisi kepada setiap cerita, ingat?
+Dialogue: 0,0:18:24.11,0:18:27.32,Default,,0,0,0,,Ada ganjaran besar.\NSaya akan beli bot sendiri.
+Dialogue: 0,0:18:27.40,0:18:29.28,Default,,0,0,0,,Tak, bukan. Kedai bot.
+Dialogue: 0,0:18:29.36,0:18:30.19,Default,,0,0,0,,Oh, ya.
+Dialogue: 0,0:18:33.41,0:18:34.41,Default,,0,0,0,,Awak dah bangun.
+Dialogue: 0,0:18:34.49,0:18:38.29,Default,,0,0,0,,Mana adik awak?\NBesar juga ganjaran untuk kepala dia, ya?
+Dialogue: 0,0:18:38.37,0:18:42.58,Default,,0,0,0,,Dibunuh. Oleh beruang. Luthera.
+Dialogue: 0,0:18:42.67,0:18:46.51,Default,,0,0,0,,Dia buah mulut semua.\NKesateria kejar dia ke utara.
+Dialogue: 0,0:18:48.84,0:18:53.22,Default,,0,0,0,,Boleh beri saya sebiji epal?\NSaya kebuluran. Kelaparan.
+Dialogue: 0,0:18:53.30,0:18:56.39,Default,,0,0,0,,- Tak bernilai jika mati, ya?\N- Tidak.
+Dialogue: 0,0:18:56.47,0:19:00.14,Default,,0,0,0,,Saya tak mahu awak sihir epal itu.
+Dialogue: 0,0:19:00.23,0:19:01.82,Default,,0,0,0,,Matahari sedang bersinar.
+Dialogue: 0,0:19:01.90,0:19:03.99,Default,,0,0,0,,Saya tak boleh guna kuasa sihir.
+Dialogue: 0,0:20:06.13,0:20:07.88,Default,,0,0,0,,Ini rahsia kita.
+Dialogue: 0,0:20:11.42,0:20:12.80,Default,,0,0,0,,Menuju ke utara, ya?
+Dialogue: 0,0:20:13.55,0:20:16.89,Default,,0,0,0,,Jumpa awak nanti, beruang kecil.
+Dialogue: 0,0:20:25.31,0:20:28.65,Default,,0,0,0,,Jadi raksasa rawa itu\Nada kaitan dengan Tentera Gelap.
+Dialogue: 0,0:20:28.73,0:20:31.36,Default,,0,0,0,,Jadi mereka memerang dengan selesema?
+Dialogue: 0,0:20:36.57,0:20:37.57,Default,,0,0,0,,Maafkan saya.
+Dialogue: 0,0:20:41.37,0:20:43.83,Default,,0,0,0,,Saya tahu saya agak kasar dengan awak.
+Dialogue: 0,0:20:44.75,0:20:48.09,Default,,0,0,0,,Saya cuma ada memori\Ntentang abang saya versi saya,
+Dialogue: 0,0:20:48.17,0:20:50.09,Default,,0,0,0,,sepanjang 15 tahun yang lalu,
+Dialogue: 0,0:20:50.17,0:20:55.22,Default,,0,0,0,,dan awak buat saya sedar bahawa\Nada banyak yang saya tak tahu tentang dia.
+Dialogue: 0,0:20:55.88,0:20:57.05,Default,,0,0,0,,Saya cemburu!
+Dialogue: 0,0:20:57.14,0:21:01.60,Default,,0,0,0,,Saya cemburu awak dapat tahu\Nsisi dia yang saya tak pernah kenal.
+Dialogue: 0,0:21:04.77,0:21:06.77,Default,,0,0,0,,Ya, saya faham.
+Dialogue: 0,0:21:08.40,0:21:10.69,Default,,0,0,0,,Tapi kedua-duanya mungkin benar.
+Dialogue: 0,0:21:10.77,0:21:14.19,Default,,0,0,0,,Dia mahu jadi kesateria,\Ntapi dia terbeban.
+Dialogue: 0,0:21:14.78,0:21:16.03,Default,,0,0,0,,Dia abang saya,
+Dialogue: 0,0:21:16.11,0:21:20.32,Default,,0,0,0,,tapi saya mahu tahu\Ntentang dia sebagai kawan awak.
+Dialogue: 0,0:21:37.59,0:21:40.64,Default,,0,0,0,,Bagaimana kita mahu cari bandar ini?
+Dialogue: 0,0:21:40.72,0:21:42.10,Default,,0,0,0,,Abang saya teliti.
+Dialogue: 0,0:21:42.18,0:21:45.52,Default,,0,0,0,,Setiap misi, setiap tugas,\Ndia catat nota yang teliti.
+Dialogue: 0,0:21:45.60,0:21:47.06,Default,,0,0,0,,Itu seperti Alfie.
+Dialogue: 0,0:21:47.14,0:21:50.18,Default,,0,0,0,,Jika dia jumpa jalan\Nke bandar purba Tianshang,
+Dialogue: 0,0:21:50.27,0:21:52.56,Default,,0,0,0,,pasti ada di bilik bacaan dia,
+Dialogue: 0,0:21:52.65,0:21:54.74,Default,,0,0,0,,di rumah kami, Landreth.
+Dialogue: 0,0:21:55.57,0:21:58.20,Default,,0,0,0,,Apa! Kita akan ke Keluarga Blade?
+Dialogue: 0,0:21:59.03,0:22:03.70,Default,,0,0,0,,Dan itu maksudnya\Nada raksasa jenis lain yang menanti…
+Dialogue: 0,0:22:06.20,0:22:07.45,Default,,0,0,0,,Ibu saya.
+Dialogue: 0,0:22:10.42,0:22:11.25,Default,,0,0,0,,Oh!
+Dialogue: 0,0:22:11.34,0:22:15.72,Default,,0,0,0,,Oh, hei! Apa yang berlaku?\NAwak dah hapuskan raksasa?
+Dialogue: 0,0:22:17.80,0:22:19.22,Default,,0,0,0,,Sebenarnya…
+Dialogue: 0,0:22:21.22,0:22:22.31,Default,,0,0,0,,Pergi dulu!
+Dialogue: 0,0:22:22.39,0:22:25.35,Default,,0,0,0,,- Pergi dulu!\N- Tiada pemulangan!
+Dialogue: 0,0:22:25.43,0:22:27.47,Default,,0,0,0,,Hei! Kembali semula!
+Dialogue: 0,0:22:29.23,0:22:30.48,Default,,0,0,0,,Alamak, sekali lagi.
+Dialogue: 0,0:22:31.44,0:22:32.86,Default,,0,0,0,,Ini berlaku lagi!
+Dialogue: 0,0:23:05.51,0:23:10.31,Default,,0,0,0,,Terjemahan sari kata oleh Muhd Syamil
